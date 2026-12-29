@@ -6,7 +6,7 @@
 ## 安装Codex插件
 
 ```bash
-codex plugin marketplace add garlicwu/monster-agent-distribution --ref v0.4.4
+codex plugin marketplace add garlicwu/monster-agent-distribution --ref v0.4.5
 codex plugin add monster-agent@monster-agent
 ```
 
